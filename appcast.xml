@@ -6,28 +6,27 @@
     <description>Foldwalls stable release feed</description>
     <language>zh-cn</language>
     <item>
-      <title>Foldwalls 1.9.0</title>
-      <pubDate>Sat, 26 Dec 2026 21:43:12 +0800</pubDate>
-      <sparkle:version>20</sparkle:version>
-      <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+      <title>Foldwalls 1.9.1</title>
+      <pubDate>Sat, 26 Dec 2026 22:48:00 +0800</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
       <description sparkle:descriptionFormat="plain-text"><![CDATA[
-Foldwalls 1.9.0 brings 14 new lyric styles to Music Desktop, with live customization, word-timed lyrics when available, and smoother wallpaper playback and browsing.
+Foldwalls 1.9.1 improves lyric timing, saves the last slider change when you close settings, and fixes the installer layout.
 
-音乐桌面
-- 打开「音乐桌面 → 歌词」，可从 14 款 Folia 动态样式和 3 款经典排版中选择。每款都配有独立预览图，播放器旁也能查看当前效果。
-- 在样式设置里边调边看，按主题调整字体、画面和动效。设置自动保存，点击窗口外或按 Esc 即可返回。
-- 歌词源提供逐字时间和译文时，会跟随播放进度显示。部分段落缺少逐字时间时，仍保留对应的逐行歌词。
-- 改善切歌、暂停和拖动进度条后的歌词同步，减少封面和歌词重复加载。
+本次修复
+- 播放器提供倍速信息时，桌面和预览里的歌词会跟着变速。歌曲总时长未知时，仍显示已播放时间，进度条不再提前走满。
+- 歌词页的示例和暂停预览只影响歌词预览，切换到唱片、封面光场或电影模式时会继续跟随当前歌曲。
+- 拖动滑块后立即点弹窗外，也会保存最后一次调整。减少连续调整时滑块回跳的情况。
+- 调整安装窗口的图标位置和文字对比度，避免辅助文件夹挡住标题。
 
-壁纸与性能
-- 优化视频壁纸循环和变速播放，减少后台唤醒。调整显示器排列时，未受影响的屏幕可以继续播放。
-- 优化大图库的索引、缩略图和保存方式，改善文件改名、移动后的收藏保留。
-- 优化云端素材下载和离线缓存，网络中断或文件校验失败时自动尝试备用线路。
+如果你从 1.8 升级
+- 打开「音乐桌面 → 歌词」，可选 14 款 Folia 动态样式和 3 款经典排版。在播放器旁预览，点「调整样式」边调边看。
+- 支持歌词源提供的逐字时间与译文。改善视频壁纸循环、多屏切换、大图库浏览和弱网下载。
 
 支持 Apple 芯片和 Intel Mac，需 macOS 14 或更高版本。
       ]]></description>
-      <enclosure url="https://github.com/ramboxian/Foldwalls/releases/download/v1.9.0/Foldwalls-1.9.0-macOS.zip" length="99124321" type="application/octet-stream" sparkle:edSignature="4lusvivaEUn0KFnJDSyQHkAnht1HMTutvqvqvfEW6Gto1fs1yzvpqtL5TyClnZQfHBfOpziS8Vppz8n9WzLTBw==" />
+      <enclosure url="https://github.com/ramboxian/Foldwalls/releases/download/v1.9.1/Foldwalls-1.9.1-macOS.zip" length="99142278" type="application/octet-stream" sparkle:edSignature="0RUwuUxSJj29ObFVHcBwazc4KG820nEwf1j9bYjlIeTaIJmKTFUKVtgZ27B+lor7Y8ZLEz28e3H4EaejnTlGDw==" />
     </item>
   </channel>
 </rss>
