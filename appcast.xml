@@ -6,25 +6,28 @@
     <description>Foldwalls stable release feed</description>
     <language>zh-cn</language>
     <item>
-      <title>Foldwalls 1.8.0</title>
-      <pubDate>Thu, 03 Sep 2026 16:26:51 +0800</pubDate>
-      <sparkle:version>19</sparkle:version>
-      <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+      <title>Foldwalls 1.9.0</title>
+      <pubDate>Sat, 26 Dec 2026 21:43:12 +0800</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0.0</sparkle:minimumSystemVersion>
       <description sparkle:descriptionFormat="plain-text"><![CDATA[
-Foldwalls 1.8.0 adds six new Music Desktop scenes, a customizable AgentGuard lock shortcut, and smoother scene browsing.
+Foldwalls 1.9.0 brings 14 new lyric styles to Music Desktop, with live customization, word-timed lyrics when available, and smoother wallpaper playback and browsing.
 
-本次更新：
-- 音乐桌面新增“琥珀光影”“陶土暖桌”“海岸微风”“日光唱台”“池畔余晖”和“晴海帆影” 6 套复古唱机场景。
-- 高清场景素材改为按需从 Foldwalls 正式云端下载并支持离线缓存，安装包仅携带轻量预览图。
-- 优化音乐场景的预览、图片解码和预热方式，减少滚动和首次显示时的卡顿。
-- 优化唱片、封面和唱臂的分层效果，让播放中的专辑封面更自然地融入场景。
-- AgentGuard 新增全局锁屏快捷键，默认为 ⌃Q，也可在设置中录入自定义组合键。
-- 改进 AgentGuard 的快捷键冲突提示、恢复流程和锁定状态反馈。
-- 调整音乐控制面板和设置布局，在较小窗口中也能更完整地显示。
-- 支持 Apple 芯片与 Intel Mac，最低支持 macOS 14.0。
+音乐桌面
+- 打开「音乐桌面 → 歌词」，可从 14 款 Folia 动态样式和 3 款经典排版中选择。每款都配有独立预览图，播放器旁也能查看当前效果。
+- 在样式设置里边调边看，按主题调整字体、画面和动效。设置自动保存，点击窗口外或按 Esc 即可返回。
+- 歌词源提供逐字时间和译文时，会跟随播放进度显示。部分段落缺少逐字时间时，仍保留对应的逐行歌词。
+- 改善切歌、暂停和拖动进度条后的歌词同步，减少封面和歌词重复加载。
+
+壁纸与性能
+- 优化视频壁纸循环和变速播放，减少后台唤醒。调整显示器排列时，未受影响的屏幕可以继续播放。
+- 优化大图库的索引、缩略图和保存方式，改善文件改名、移动后的收藏保留。
+- 优化云端素材下载和离线缓存，网络中断或文件校验失败时自动尝试备用线路。
+
+支持 Apple 芯片和 Intel Mac，需 macOS 14 或更高版本。
       ]]></description>
-      <enclosure url="https://github.com/ramboxian/Foldwalls/releases/download/v1.8.0/Foldwalls-1.8.0-macOS.zip" length="91737301" type="application/octet-stream" sparkle:edSignature="xNmsd178hWqlyk8XAhGwdgyMJ4s16wsqHABgqj/RIQRBeuCywLi7MzvmPFr/xlqa5bpevUBUJzrf91Ec2ZCpDA==" />
+      <enclosure url="https://github.com/ramboxian/Foldwalls/releases/download/v1.9.0/Foldwalls-1.9.0-macOS.zip" length="99124321" type="application/octet-stream" sparkle:edSignature="4lusvivaEUn0KFnJDSyQHkAnht1HMTutvqvqvfEW6Gto1fs1yzvpqtL5TyClnZQfHBfOpziS8Vppz8n9WzLTBw==" />
     </item>
   </channel>
 </rss>
